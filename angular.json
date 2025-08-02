@@ -14,6 +14,11 @@
           "builder": "@angular/build:application",
           "options": {
             "browser": "src/main.ts",
+            "outputPath": "dist/smart-bus-tracking",
+            "index": "src/index.html",
+            "polyfills": [
+              "src/polyfills.ts"
+            ],
             "tsConfig": "tsconfig.app.json",
             "assets": [
               {
@@ -81,5 +86,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "4f958b4a-2186-4c36-9b82-2158471bf61d"
   }
 }

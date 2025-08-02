@@ -1,0 +1,18 @@
+<div class="max-w-xl mx-auto p-8 rounded-lg shadow-lg bg-white mt-10">
+  <h2 class="text-2xl font-bold mb-6 text-blue-700">Live School Bus Tracking</h2>
+
+  <div class="flex space-x-4 items-center mb-4">
+    <div class="w-12 h-12 rounded-full bg-yellow-300 flex items-center justify-center text-2xl">🚌</div>
+    <div>
+      <div class="font-semibold text-lg">Bus #{{bus?.busNumber}}</div>
+      <div class="text-gray-500 text-sm">Currently at: {{bus?.stop}}</div>
+    </div>
+  </div>
+
+  <div id="map" class="w-full h-64 rounded shadow" style="background: #eee;">
+    <span class="flex items-center justify-center h-full text-gray-400">[Map placeholder]</span>
+  </div>
+  <button (click)="fetchBus()" class="mt-6 px-6 py-2 bg-blue-700 text-white rounded hover:bg-blue-800 focus:outline-none">
+    Refresh Location
+  </button>
+</div>
